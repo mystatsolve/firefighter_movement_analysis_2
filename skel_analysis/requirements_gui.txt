@@ -1,0 +1,10 @@
+# GUI 앱 의존성 (Python 3.10)
+PyQt6>=6.5.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# 기존 분석 파이프라인 의존성
+depthai>=2.24.0
+mediapipe>=0.10.0
+matplotlib>=3.7.0
+Pillow>=10.0.0

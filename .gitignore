@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+
+# 가상환경
+py310/
+venv/
+env/
+
+# 녹화 출력물 (용량 큰 파일)
+skel_analysis/output/*.mp4
+skel_analysis/output/*.avi
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# MediaPipe 모델 (바이너리)
+*.task
+
+# depthai 캐시 및 크래시 덤프
+.cache/
+skel_analysis/.cache/
+
+# 출력 데이터 (대용량)
+skel_analysis/output/
